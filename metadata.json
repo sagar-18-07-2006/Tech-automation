@@ -1,0 +1,6 @@
+{
+  "name": "TechScout",
+  "description": "Automated tech startup discovery, daily careers page change tracking, Excel export, and direct Google Sheets sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
